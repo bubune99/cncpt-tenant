@@ -25,7 +25,7 @@ cncpt-tenant/
 
 ## 🛠 Technology Stack
 
-- **Frontend**: Next.js 14+, React, TypeScript
+- **Frontend**: Next.js 15, React 19, TypeScript
 - **UI**: shadcn/ui, Tailwind CSS
 - **Database**: Neon PostgreSQL, Drizzle ORM
 - **Workflows**: ReactFlow
