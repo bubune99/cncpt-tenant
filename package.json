@@ -21,10 +21,7 @@
       "@tailwindcss/oxide",
       "esbuild",
       "prisma"
-    ],
-    "patchedDependencies": {
-      "react-joyride@2.9.3": "patches/react-joyride@2.9.3.patch"
-    }
+    ]
   },
   "scripts": {
     "postinstall": "prisma generate --schema=prisma/cms/schema.prisma && prisma generate --schema=prisma/far-cms/schema.prisma",

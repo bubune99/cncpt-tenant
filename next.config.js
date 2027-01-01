@@ -81,6 +81,16 @@ const nextConfig = {
     // Enable experimental features if needed
   },
 
+  webpack(config) {
+    // react-joyride 2 names two React DOM exports that React 19 removed. They sit in branches that only run on
+    // React 15, so skip webpack's missing-export check for this one file. Remove with the move to react-joyride 3.
+    config.module.rules.push({
+      test: /[\\/]react-joyride[\\/]dist[\\/]index\.mjs$/,
+      parser: { importExportsPresence: false },
+    });
+    return config;
+  },
+
   async headers() {
     return [
       {
